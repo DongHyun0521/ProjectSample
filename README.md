@@ -1,7 +1,7 @@
 # Spring MVC 회원·게시판 웹 (JSP + MyBatis)
 
 회원가입·로그인과 게시판(글, 답글, 댓글, 검색, 페이징)을 갖춘 Spring MVC 웹 애플리케이션입니다.
-앞선 [SpringSample4](https://github.com/DongHyun0521/SpringSample4) 게시판에 회원 기능과 공통 레이아웃을 더해 하나의 사이트로 묶었습니다.
+같은 게시판을 JSP Model 1 → Model 2 → Spring으로 옮겨 온 실습의 마지막 단계로, [SpringSample4](https://github.com/DongHyun0521/SpringSample4)에 공통 레이아웃과 회원 흐름을 더해 하나의 사이트로 정리했습니다.
 
 MBC 아카데미 컴퓨터 교육센터 [에스트래픽] 스마트 모빌리티 DX Academy 과정 실습입니다 (2026.01).
 
